@@ -31,7 +31,7 @@ Building fast web apps, practical tools, and clean interfaces from Bangladesh.
 #### [DengueSense](https://github.com/marufh-dev/DengueSense)
 
 <a href="https://github.com/marufh-dev/DengueSense">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=marufh-dev&repo=DengueSense&bg_color=0D1117&border_color=30363D&title_color=E6EDF3&text_color=8B949E&icon_color=58A6FF" alt="DengueSense Repository" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=marufh-dev&repo=DengueSense&bg_color=0D1117&border_color=30363D&title_color=E6EDF3&text_color=8B949E&icon_color=58A6FF&v=2" alt="DengueSense Repository" />
 </a>
 
 <br /><br />
