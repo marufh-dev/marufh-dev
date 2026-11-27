@@ -1,64 +1,49 @@
-<div align="center">
+# Maruf Hossain
 
-# Hi, I'm Maruf Hossain 👋
+**Full-Stack Developer & CSE Undergraduate** — Pirojpur Science & Technology University (PRSTU), Bangladesh.
 
-**CSE Undergrad • Full-Stack Web Developer • Systems Tinkerer**
-
-Building fast web apps, practical tools, and clean interfaces from Bangladesh.
-
-[![GitHub](https://img.shields.io/badge/GitHub-marufh--dev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marufh-dev)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:connect.marufhossain@gmail.com)
-
-</div>
+[![GitHub](https://img.shields.io/badge/GitHub-marufh--dev-21262D?style=flat-square&logo=github&logoColor=E6EDF3&labelColor=0D1117)](https://github.com/marufh-dev)
+[![Email](https://img.shields.io/badge/Email-connect.marufhossain%40gmail.com-21262D?style=flat-square&logo=gmail&logoColor=E6EDF3&labelColor=0D1117)](mailto:connect.marufhossain@gmail.com)
 
 ---
 
-### 👨‍💻 About Me
+### Overview
 
-- 🎓 Pursuing a **B.Sc. in Computer Science & Engineering** at Pirojpur Science & Technology University (PRSTU)
-- 🛠️ Building full-stack web apps with **React, Next.js, Node.js, Python and Supabase**
-- 💻 Also into **C/C++**, Linux/OS customization, and AI-assisted developer workflows
-- ⚡ Focused on shipping lightweight, real-world software that people actually use
+Computer Science & Engineering student focused on building fast, practical web applications and lightweight software. My work centers on full-stack development with **React, Next.js, Node.js, Python, and Supabase**, alongside lower-level **C/C++**, Linux system customization, and AI-assisted developer workflows.
 
 ---
 
-### 🚀 Featured Project
+### Featured Project
 
-<div align="center">
-  <a href="https://github.com/marufh-dev/DengueSense">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=marufh-dev&repo=DengueSense&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="DengueSense Repository" />
-  </a>
-</div>
+#### [DengueSense](https://github.com/marufh-dev/DengueSense)
 
----
+<a href="https://github.com/marufh-dev/DengueSense">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=marufh-dev&repo=DengueSense&bg_color=0D1117&border_color=30363D&title_color=E6EDF3&text_color=8B949E&icon_color=58A6FF" alt="DengueSense" />
+</a>
 
-### 🧰 Tech Stack
+<br />
 
-**Languages**  
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-**Frontend & Backend**  
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
-
-**Tools & Deployment**  
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+[![Language](https://img.shields.io/github/languages/top/marufh-dev/DengueSense?style=flat-square&labelColor=0D1117&color=21262D)](https://github.com/marufh-dev/DengueSense)
+[![Last Commit](https://img.shields.io/github/last-commit/marufh-dev/DengueSense?style=flat-square&labelColor=0D1117&color=21262D)](https://github.com/marufh-dev/DengueSense/commits)
+[![Stars](https://img.shields.io/github/stars/marufh-dev/DengueSense?style=flat-square&labelColor=0D1117&color=21262D)](https://github.com/marufh-dev/DengueSense/stargazers)
+[![Repo Size](https://img.shields.io/github/repo-size/marufh-dev/DengueSense?style=flat-square&labelColor=0D1117&color=21262D)](https://github.com/marufh-dev/DengueSense)
 
 ---
 
-### 📊 GitHub Stats
+### Technical Stack
 
-<div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=marufh-dev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Maruf's GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marufh-dev&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
-</div>
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | `C` `C++` `Python` `TypeScript` `JavaScript` |
+| **Frontend** | `React` `Next.js` `HTML5` `CSS3` |
+| **Backend & Data** | `Node.js` `Express` `PostgreSQL` `Supabase` |
+| **Infrastructure & OS** | `Git` `Linux` `Vercel` `Netlify` |
+
+---
+
+### Metrics
+
+<p align="left">
+  <img height="155" src="https://github-readme-stats.vercel.app/api?username=marufh-dev&show_icons=true&hide_rank=true&bg_color=0D1117&border_color=30363D&title_color=E6EDF3&text_color=8B949E&icon_color=58A6FF" alt="GitHub Stats" />
+  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marufh-dev&layout=compact&bg_color=0D1117&border_color=30363D&title_color=E6EDF3&text_color=8B949E" alt="Top Languages" />
+</p>
