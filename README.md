@@ -31,7 +31,7 @@ Building fast web apps, practical tools, and clean interfaces from Bangladesh.
 #### [DengueSense](https://github.com/marufh-dev/DengueSense)
 
 <a href="https://github.com/marufh-dev/DengueSense">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=marufh-dev&repo=DengueSense&bg_color=0D1117&border_color=30363D&title_color=E6EDF3&text_color=8B949E&icon_color=58A6FF&v=2" alt="DengueSense Repository" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=marufh-dev&repo=DengueSense&bg_color=0D1117&border_color=30363D&title_color=E6EDF3&text_color=8B949E&icon_color=58A6FF" alt="DengueSense Repository" />
 </a>
 
 <br /><br />
@@ -74,6 +74,6 @@ Building fast web apps, practical tools, and clean interfaces from Bangladesh.
 ### <img src="https://api.iconify.design/lucide/bar-chart-2.svg?color=%2358A6FF" width="17" height="17" /> &nbsp;GitHub Stats
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=marufh-dev&show_icons=true&hide_rank=true&bg_color=0D1117&border_color=30363D&title_color=E6EDF3&text_color=8B949E&icon_color=58A6FF" alt="Maruf's GitHub Stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marufh-dev&layout=compact&bg_color=0D1117&border_color=30363D&title_color=E6EDF3&text_color=8B949E" alt="Top Languages" />
+  <img height="160" src="https://github-readme-stats-fast.vercel.app/api?username=marufh-dev&show_icons=true&hide_rank=true&bg_color=0D1117&border_color=30363D&title_color=E6EDF3&text_color=8B949E&icon_color=58A6FF" alt="Maruf's GitHub Stats" />
+  <img height="160" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=marufh-dev&layout=compact&bg_color=0D1117&border_color=30363D&title_color=E6EDF3&text_color=8B949E" alt="Top Languages" />
 </div>
